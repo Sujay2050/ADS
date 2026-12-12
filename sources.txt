@@ -1,5 +1,4 @@
-# One source URL per line. The builder downloads and merges these sources.
-# Start with the lighter lists to reduce false positives and dataset size.
-https://raw.githubusercontent.com/hagezi/dns-blocklists/main/hosts/light.txt
+# External blocklist sources
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
-https://small.oisd.nl/dnsmasq
+https://adaway.org/hosts.txt
+https://v.firebog.net/hosts/AdguardDNS.txt
