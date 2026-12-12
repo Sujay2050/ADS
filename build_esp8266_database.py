@@ -7,10 +7,25 @@ OUTPUT = Path("database/esp8266-domains.txt")
 
 MAX_DOMAINS = 2000
 
-if not SOURCE.exists():
-    raise SystemExit("Source database not found")
+# Important domains to prioritize
+PRIORITY_DOMAINS = {
+    "doubleclick.net",
+    "googleadservices.com",
+    "googlesyndication.com",
+    "adservice.google.com",
+    "adnxs.com",
+    "adsrvr.org",
+    "amazon-adsystem.com",
+    "app-measurement.com",
+    "scorecardresearch.com",
+    "outbrain.com",
+    "taboola.com",
+}
 
 domains = set()
+
+if not SOURCE.exists():
+    raise SystemExit("Source database not found")
 
 with SOURCE.open("r", encoding="utf-8", errors="ignore") as f:
     for line in f:
@@ -29,16 +44,23 @@ with SOURCE.open("r", encoding="utf-8", errors="ignore") as f:
         ):
             domains.add(domain)
 
-# Deterministic sampling across the complete database.
-selected = sorted(
-    domains,
+selected = set(PRIORITY_DOMAINS)
+
+# Add remaining domains deterministically
+remaining = sorted(
+    domains - selected,
     key=lambda d: hashlib.sha256(d.encode()).hexdigest()
-)[:MAX_DOMAINS]
+)
+
+selected.update(remaining[:MAX_DOMAINS - len(selected)])
 
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-OUTPUT.write_text("\n".join(sorted(selected)) + "\n",
-                  encoding="utf-8")
+OUTPUT.write_text(
+    "\n".join(sorted(selected)) + "\n",
+    encoding="utf-8"
+)
 
-print("Total source domains:", len(domains))
+print("Source domains:", len(domains))
+print("Priority domains:", len(PRIORITY_DOMAINS))
 print("ESP8266 domains:", len(selected))
 print("Output bytes:", OUTPUT.stat().st_size)
