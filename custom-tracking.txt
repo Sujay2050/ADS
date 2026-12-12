@@ -1,0 +1,2 @@
+# Add verified tracking domains here, one per line.
+tracker.example.test

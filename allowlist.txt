@@ -1,0 +1,2 @@
+# Domains and parent domains to exclude from the final blocklist.
+# Keep essential services and any domain that causes app breakage here.

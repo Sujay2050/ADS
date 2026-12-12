@@ -1,0 +1,2 @@
+# Add verified India-specific ad domains here, one per line.
+# Do not assume a domain is an ad domain just because it is used by an Indian app.
