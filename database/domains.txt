@@ -1,5 +1,3 @@
-0.0.0.0.creative.hpyrdr.com
-0.0.0.0.hpyrdr.com
 0.ackzany.com
 0.athwartwhoafat.com
 0.avmarket.rs
@@ -155712,7 +155710,6 @@ pub-dev.novaonx.com
 pub-referral-widget.current.us
 pub-sdk-cfg.criteo.com
 pub.aanetwork.vn
-pub.adfirmative.com
 pub.adflex.vn
 pub.akadigital.vn
 pub.axiatraders.com
