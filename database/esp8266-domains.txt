@@ -63,7 +63,6 @@ ads.cdnslate.com
 ads.co.com
 ads.cocomobi.com
 ads.granadamedia.com
-ads.lehighvalleylive.com
 ads.tiscali.it
 ads.tremorhub.com
 ads.twdcgrid.com
@@ -88,6 +87,7 @@ air.lampehuset.no
 aiwanma99.com
 ajrkm1.com
 ak.maxserving.com
+akbtbo.hairmedical-doctor.com
 akita.kz
 al.andmel.jp
 al.ruban-de-chouchou.jp
@@ -145,7 +145,6 @@ api.evandrocanello.com.br
 api.farmaciaartesanal.com
 api.larissaoliveira.adv.br
 api.mestresdosite.com.br
-api.rlcdn.com
 api.securityleaders.com.br
 api.smartechmetrics.com
 api.tawnfeed.com
@@ -163,9 +162,9 @@ app.mgoblue.com
 app.mybigc.net
 app.oncustomer.asia
 app.smart.vivint.com
-app2.salesmanago.pl
 applesometimes.com
 apricotquaycorner.shop
+apryki.hackerstalk.co.kr
 ar1.aza.io
 arditopossedurio.org
 arjoflos.com
@@ -175,6 +174,7 @@ asm3.z1.adserver.com
 assets1.adroll.com
 atlas-upd.com
 audit.303br.net
+aujvlx.viladosantos.com.br
 aukcja-78461384.cfd
 autoid.com
 b.siftscience.com
@@ -263,6 +263,7 @@ cdn.sail-horizon.com
 cdn.surfcountor.com
 cdn.tapstream.com
 centrum24.on-account.online
+centurekilldee.cyou
 cfhkjykzdokvh.space
 cgvxzkfcfkkhk.site
 chanlemomo.zyrosite.com
@@ -303,6 +304,7 @@ conecta.jessicalaine.com.br
 conferenceturkeybooking.com
 connect.unitiwholesale.com
 console.pppmag.com
+contoidveniam.rest
 converge-digital.com
 coolaspen.tech
 cooperation.mitochondriak.com
@@ -389,7 +391,7 @@ data.rtcdpsummitlab.test.ajo.adobe.com
 data.salonsvanbogaert.be
 data.serverrack24.com
 data.sg-email.princess.com
-data.welife.es
+data.trialaser.ie
 dataone.flavorinthejar.com
 datasarcti.casa
 db6.sitestats.com
@@ -526,6 +528,7 @@ fr.nutrivics.com
 fraats.atome3d.com
 freesia45.top
 frelkdlasmna.cloudaccess.host
+ftcpjv.sacha.fr
 ftpqnewfkkgcfv.com
 fundpilotaianalisis.pro
 funnyreign.com
@@ -559,7 +562,6 @@ gmailapcq6.eblink5.com
 go-v4.savethereef.xyz
 go.careallies.com
 go.clickwhore.com
-go.drvegan.com
 go.e.mailchimp.com
 go.earlywarning.com
 go.exactonline.com
@@ -695,6 +697,7 @@ indicative.com
 inf9273298-fktdsplus.pl
 info.afidence.com
 info.chalkandwire.com
+info.geonetric.com
 info.gostanford.com
 info.inigral.com
 info.relphbenefitadvisors.aleragroup.com
@@ -732,7 +735,9 @@ jubnaadserve.com
 judgeauthority.com
 judo.salon.com
 jusgrmawfbaqu.com
+jwgcxv44ne5mcmw.cfd
 jyskdeal.shop
+kaamagaurie.com
 kailywoodl.casa
 kajuaru-uedingunoaide.com
 kaweled.top
@@ -800,12 +805,10 @@ load.gtmstape.canvasink.ro
 load.measure.hcaconstructionservices.com
 load.metrics.geewiz.co.za
 load.moredata.jjgruppen.se
-load.ntprtjqc.zizzifashion.fr
 load.padrao.caponeclub.com.br
 load.server.b26.com.br
 load.server.fragranceclubbd.com
 load.server.sellexbd.com
-load.server.way2goremodeling.com
 load.servidor.focopill.com.br
 load.sgtm.advancedforcesgroup.com
 load.sgtm.dogologyuniversity.com
@@ -829,6 +832,7 @@ logi4.xiti.com
 login.apptimus.media
 logs.dynamicauth.com
 looktotheright.com
+love.creasquare.ch
 lpcopyvs.hameshainvest.com
 lrhyty.meteovista.be
 ltzxsfr.bond
@@ -851,6 +855,8 @@ marketing.biotek.com
 marketing.bloomingtonmn.org
 marketing.doprocess.com
 marketing.insideetfs.com
+marketing.sossystems.co.uk
+marketing.tourismkelowna.com
 marketing.triconamericanhomes.com
 marketing.trusteedplans.com
 marketing.visitgreaterps.com
@@ -907,6 +913,7 @@ metrics.sothebys.com
 metrics.suunto.com
 metrics.thelightforcecenter.com
 metrics.thepubconference.co.uk
+metrics.westelm.ca
 metrics.yourshowdown.com
 metrix.avon.uk.com
 mettend-hamous.xyz
@@ -1015,7 +1022,6 @@ page.downloads.cooperlighting.com
 pageantfrolicborgh.cfd
 panda.khadibeauty.com
 parcel.duejun4sfy51ggf.nildenaksoy.com
-parisbagselect.com
 particumbre-ai.net
 partner.metagram.sk
 partner.tinecostore.cz
@@ -1024,7 +1030,6 @@ passt.cleens.co.uk
 patesihobbet.com
 path.americansavinghacks.com
 pcash.globalmailer5.com
-pdbmlcujykqfo.website
 pdcqkazovygxp.online
 pepcortexatom-app.digital
 perk0mean.com
@@ -1075,6 +1080,7 @@ prmtracking.com
 pro.prohost.net.br
 prolicensekeys.com
 properties.insiterealestate.com
+prospermyocoel.com
 proud-unit-48e5.orlandohoward834raj2.workers.dev
 pspagn.botb.com
 ptelastaxo.com
@@ -1119,6 +1125,7 @@ r6---sn-h557snl6.googlevideo.com
 r9---sn-nv47lnek.googlevideo.com
 ragckcvjwcgos.com
 raldevorn-es.sbs
+rametsliquify.cyou
 randamira-ro.com
 randmcnally.112.2o7.net
 ranlq.homedics.com
@@ -1202,7 +1209,6 @@ server.brujhas.com
 server.casadebolosvilas.com.br
 server.castrobd.com
 server.glamourladyshop.com
-server.growthcompliance.com.br
 server.informatique.nl
 server.mener.com.br
 server.musicadocasal.com
@@ -1240,7 +1246,6 @@ sgtm.fewoferien.de
 sgtm.ibix.it
 sgtm.jkhealthylife.shop
 sgtm.mapgears.com
-sgtm.noshirt.com
 sgtm.pilchs.com.br
 sgtm.purplecarrot.com
 sgtm.secretveneers.online
@@ -1304,7 +1309,6 @@ snalytics.allianz-assistance.at
 snerventos.casa
 sniiwbgyrsnbd.site
 so.blueplus.ch
-softcloudtrail.com
 softonic.de.intellitxt.com
 solidariteitwelvaart-digital.pages.dev
 solutions.techdata.com
@@ -1391,7 +1395,6 @@ sst.isarcus.it
 sst.isscolombia.com
 sst.kynagon.nl
 sst.landaumedia.de
-sst.laventurehotel.com
 sst.loopify.world
 sst.mediportcadix.be
 sst.mysafety.fi
@@ -1456,7 +1459,6 @@ static.meteorsolutions.com
 static.nectarads.com
 static.returngo.ai
 static.step.dk
-static.tbllprem.com
 statistik.markenwirbel.de
 stats.bestledreview.com
 stats.boringproxy.io
@@ -1650,13 +1652,11 @@ veectrshtsdlk.site
 vehemenceoccupied.com
 verbvoghcgozv.site
 vertex8219.pro
-veskitnerved.com
 vestodigitalplatform.online
 vghxvngafvxtf.space
 vgsysjilsolts.site
 vhfjkm5.eynijmqlgbgpehencc1k114.cyou
 vhiwzqas.netlingerie.fr
-viads.com
 vidout.net
 vietcapitalc.top
 vietnamraa.vip
@@ -1703,6 +1703,7 @@ wert-vision-gpt.click
 westernunion-247online-banking.weebly.com
 wftwr86nu2.casino-uden-id.dk
 whatif.nl.adobe.com
+wherritnapes.cyou
 whisperofisaak.com
 who.nie.easebar.com
 wigglyquit.pro
@@ -1726,7 +1727,6 @@ wvvoousaenpzv.space
 ww1.tongji123.com
 ww302.smartadserver.com
 www.13tabs.com
-www.247classified.co.uk
 www.31d.net
 www.3turtles.com
 www.4658937499.sbs
